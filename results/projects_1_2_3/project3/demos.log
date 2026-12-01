@@ -1,0 +1,334 @@
+Beginning 2000 episodes of Training
+Reinforcement Learning Status:
+	Completed 100 out of 2000 training episodes
+	Average Rewards over all training: -500.72
+	Average Rewards for last 100 episodes: -500.72
+	Episode took 0.29 seconds
+Reinforcement Learning Status:
+	Completed 200 out of 2000 training episodes
+	Average Rewards over all training: -506.39
+	Average Rewards for last 100 episodes: -512.06
+	Episode took 0.37 seconds
+Reinforcement Learning Status:
+	Completed 300 out of 2000 training episodes
+	Average Rewards over all training: -508.64
+	Average Rewards for last 100 episodes: -513.13
+	Episode took 0.46 seconds
+Reinforcement Learning Status:
+	Completed 400 out of 2000 training episodes
+	Average Rewards over all training: -466.91
+	Average Rewards for last 100 episodes: -341.74
+	Episode took 0.47 seconds
+Reinforcement Learning Status:
+	Completed 500 out of 2000 training episodes
+	Average Rewards over all training: -443.55
+	Average Rewards for last 100 episodes: -350.12
+	Episode took 0.47 seconds
+Reinforcement Learning Status:
+	Completed 600 out of 2000 training episodes
+	Average Rewards over all training: -402.68
+	Average Rewards for last 100 episodes: -198.28
+	Episode took 0.50 seconds
+Reinforcement Learning Status:
+	Completed 700 out of 2000 training episodes
+	Average Rewards over all training: -386.64
+	Average Rewards for last 100 episodes: -290.43
+	Episode took 0.50 seconds
+Reinforcement Learning Status:
+	Completed 800 out of 2000 training episodes
+	Average Rewards over all training: -368.28
+	Average Rewards for last 100 episodes: -239.76
+	Episode took 0.54 seconds
+Reinforcement Learning Status:
+	Completed 900 out of 2000 training episodes
+	Average Rewards over all training: -343.03
+	Average Rewards for last 100 episodes: -141.03
+	Episode took 0.55 seconds
+Reinforcement Learning Status:
+	Completed 1000 out of 2000 training episodes
+	Average Rewards over all training: -310.64
+	Average Rewards for last 100 episodes: -19.10
+	Episode took 0.58 seconds
+Reinforcement Learning Status:
+	Completed 1100 out of 2000 training episodes
+	Average Rewards over all training: -289.47
+	Average Rewards for last 100 episodes: -77.85
+	Episode took 0.53 seconds
+Reinforcement Learning Status:
+	Completed 1200 out of 2000 training episodes
+	Average Rewards over all training: -268.37
+	Average Rewards for last 100 episodes: -36.16
+	Episode took 0.50 seconds
+Reinforcement Learning Status:
+	Completed 1300 out of 2000 training episodes
+	Average Rewards over all training: -243.52
+	Average Rewards for last 100 episodes: 54.58
+	Episode took 0.54 seconds
+Reinforcement Learning Status:
+	Completed 1400 out of 2000 training episodes
+	Average Rewards over all training: -216.47
+	Average Rewards for last 100 episodes: 135.17
+	Episode took 0.51 seconds
+Reinforcement Learning Status:
+	Completed 1500 out of 2000 training episodes
+	Average Rewards over all training: -184.20
+	Average Rewards for last 100 episodes: 267.60
+	Episode took 0.49 seconds
+Reinforcement Learning Status:
+	Completed 1600 out of 2000 training episodes
+	Average Rewards over all training: -161.04
+	Average Rewards for last 100 episodes: 186.33
+	Episode took 0.49 seconds
+Reinforcement Learning Status:
+	Completed 1700 out of 2000 training episodes
+	Average Rewards over all training: -135.27
+	Average Rewards for last 100 episodes: 277.06
+	Episode took 0.50 seconds
+Reinforcement Learning Status:
+	Completed 1800 out of 2000 training episodes
+	Average Rewards over all training: -115.72
+	Average Rewards for last 100 episodes: 216.74
+	Episode took 0.51 seconds
+Reinforcement Learning Status:
+	Completed 1900 out of 2000 training episodes
+	Average Rewards over all training: -92.34
+	Average Rewards for last 100 episodes: 328.40
+	Episode took 0.49 seconds
+Reinforcement Learning Status:
+	Completed 2000 out of 2000 training episodes
+	Average Rewards over all training: -76.34
+	Average Rewards for last 100 episodes: 227.76
+	Episode took 0.47 seconds
+Training Done (turning off epsilon and alpha)
+---------------------------------------------
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 501
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 502
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Reinforcement Learning Status:
+	Completed 100 test episodes
+	Average Rewards over testing: 499.57
+	Average Rewards for last 100 episodes: 499.57
+	Episode took 0.55 seconds
+Average Score: 499.57
+Scores:        503.0, 495.0, 495.0, 501.0, 499.0, 503.0, 503.0, 503.0, 495.0, 501.0, 495.0, 495.0, 499.0, 501.0, 499.0, 503.0, 503.0, 503.0, 503.0, 499.0, 499.0, 495.0, 502.0, 499.0, 503.0, 499.0, 499.0, 501.0, 495.0, 495.0, 499.0, 502.0, 501.0, 501.0, 502.0, 499.0, 502.0, 495.0, 502.0, 503.0, 503.0, 495.0, 503.0, 499.0, 502.0, 495.0, 495.0, 503.0, 499.0, 503.0, 501.0, 501.0, 503.0, 503.0, 503.0, 495.0, 503.0, 503.0, 495.0, 495.0, 503.0, 503.0, 499.0, 499.0, 501.0, 495.0, 495.0, 502.0, 495.0, 499.0, 499.0, 499.0, 503.0, 503.0, 501.0, 495.0, 499.0, 495.0, 499.0, 503.0, 499.0, 499.0, 499.0, 502.0, 501.0, 495.0, 501.0, 499.0, 499.0, 495.0, 501.0, 499.0, 499.0, 502.0, 503.0, 499.0, 495.0, 495.0, 499.0, 499.0
+Win Rate:      100/100 (1.00)
+Record:        Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win
+Pacman emerges victorious! Score: 502
+Average Score: 502.0
+Scores:        502.0
+Win Rate:      1/1 (1.00)
+Record:        Win
+Beginning 50 episodes of Training
+Training Done (turning off epsilon and alpha)
+---------------------------------------------
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 523
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 523
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 523
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Reinforcement Learning Status:
+	Completed 50 test episodes
+	Average Rewards over testing: 527.28
+	Average Rewards for last 100 episodes: 476.39
+	Episode took 0.49 seconds
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 523
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 523
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 527
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 525
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Pacman emerges victorious! Score: 529
+Average Score: 527.58
+Scores:        529.0, 529.0, 527.0, 523.0, 525.0, 529.0, 523.0, 529.0, 529.0, 525.0, 525.0, 527.0, 529.0, 529.0, 527.0, 527.0, 527.0, 523.0, 529.0, 529.0, 529.0, 527.0, 527.0, 527.0, 527.0, 527.0, 527.0, 527.0, 529.0, 527.0, 529.0, 525.0, 527.0, 527.0, 529.0, 529.0, 527.0, 529.0, 529.0, 525.0, 527.0, 527.0, 527.0, 525.0, 529.0, 525.0, 527.0, 529.0, 529.0, 529.0, 529.0, 529.0, 527.0, 529.0, 529.0, 529.0, 529.0, 529.0, 527.0, 527.0, 529.0, 527.0, 527.0, 523.0, 529.0, 529.0, 529.0, 525.0, 529.0, 527.0, 529.0, 523.0, 529.0, 527.0, 529.0, 527.0, 529.0, 527.0, 527.0, 529.0, 527.0, 529.0, 527.0, 529.0, 527.0, 529.0, 529.0, 529.0, 529.0, 529.0, 529.0, 527.0, 525.0, 527.0, 527.0, 529.0, 525.0, 529.0, 529.0, 529.0
+Win Rate:      100/100 (1.00)
+Record:        Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win
+Pacman emerges victorious! Score: 529
+Average Score: 529.0
+Scores:        529.0
+Win Rate:      1/1 (1.00)
+Record:        Win

@@ -1,0 +1,14 @@
+[
+  {
+    "cost_function": "Prefer East: 0.5^x",
+    "steps": 74,
+    "cost": 1.000976583804004,
+    "expanded": 260
+  },
+  {
+    "cost_function": "Prefer West: 2^x",
+    "steps": 152,
+    "cost": 17183280440,
+    "expanded": 173
+  }
+]

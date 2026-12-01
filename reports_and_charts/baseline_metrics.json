@@ -1,0 +1,49 @@
+{
+  "q1": {
+    "accuracy": 100.0,
+    "weights": [
+      7.929,
+      15.8622,
+      -8.0
+    ],
+    "time_sec": 0.781
+  },
+  "q2": {
+    "epochs": 83,
+    "train_mse": 0.001063,
+    "dense_mse": 0.001045,
+    "mae": 0.024631,
+    "r2": 0.99791,
+    "time_sec": 1.159
+  },
+  "q3": {
+    "val_acc": 97.98,
+    "test_acc": 97.7,
+    "macro_f1": 97.68,
+    "params": 235146,
+    "time_sec": 15.85
+  },
+  "q4": {
+    "dev_acc": 86.0,
+    "test_acc": 85.4,
+    "macro_f1": 85.53,
+    "params": 79365,
+    "time_sec": 51.97
+  },
+  "q5": {
+    "test_acc": 98.0,
+    "params": 87955,
+    "time_sec": 20.92
+  },
+  "q6": {
+    "max_row_sum_error": 1.1920928955078125e-07,
+    "upper_triangle_leakage": 0.0
+  },
+  "q7_baseline": {
+    "vocab_size": 65,
+    "corpus_chars": 1115393,
+    "initial_loss": 4.3111,
+    "final_loss": 2.0338,
+    "time_sec": 20.03
+  }
+}

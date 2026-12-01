@@ -1,0 +1,42 @@
+{
+  "project": 5,
+  "command": "python autograder.py --no-graphics",
+  "questions": [
+    {
+      "question": "q1",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q2",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q3",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q4",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q5",
+      "earned": 3,
+      "maximum": 3
+    },
+    {
+      "question": "q6",
+      "earned": 2,
+      "maximum": 2
+    }
+  ],
+  "earned": 25,
+  "maximum": 25,
+  "passed": true,
+  "exit_code": 0,
+  "duration_seconds": 140.938,
+  "generated_at": "2026-12-01T08:39:16.595162+00:00"
+}

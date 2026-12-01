@@ -1,0 +1,42 @@
+{
+  "project": 2,
+  "command": [
+    "C:\\Python311\\python.exe",
+    "-u",
+    "autograder.py",
+    "--no-graphics"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 5.694780300000275,
+  "questions": [
+    {
+      "question": "q1",
+      "earned": 4,
+      "maximum": 4
+    },
+    {
+      "question": "q2",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q3",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q4",
+      "earned": 5,
+      "maximum": 5
+    },
+    {
+      "question": "q5",
+      "earned": 6,
+      "maximum": 6
+    }
+  ],
+  "earned": 25,
+  "maximum": 25,
+  "passed": true,
+  "scope": "Local official technical tests; excludes online AI reflection."
+}

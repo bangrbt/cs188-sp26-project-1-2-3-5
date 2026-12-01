@@ -1,0 +1,14 @@
+{
+  "starter_files_checked": 113,
+  "modified_files": [
+    "analysis.py",
+    "qlearningAgents.py",
+    "valueIterationAgents.py"
+  ],
+  "archive_sha256": "93180c14ee1fa6f95cb7539e53d566229ee807eec690b562daa17ec83e98ad44",
+  "project": 3,
+  "demo_seed": 188,
+  "generated_at": "2026-12-01T15:36:12.568121+07:00",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "assignment": "https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj3/"
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "noise": 0.2,
+    "states": [
+      {
+        "state": "TERMINAL_STATE",
+        "value": 0,
+        "policy": null,
+        "q_values": {}
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "value": 1.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": 1.0
+        }
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "value": -17.28,
+        "policy": "west",
+        "q_values": {
+          "north": -74.649744,
+          "west": -17.28,
+          "south": -74.649744,
+          "east": -39.917952
+        }
+      },
+      {
+        "state": [
+          1,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          2,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          2,
+          1
+        ],
+        "value": -30.4416,
+        "policy": "west",
+        "q_values": {
+          "north": -76.8454848,
+          "west": -30.4416,
+          "south": -76.8454848,
+          "east": -44.3222784
+        }
+      },
+      {
+        "state": [
+          2,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          3,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          3,
+          1
+        ],
+        "value": -36.55872,
+        "policy": "east",
+        "q_values": {
+          "north": -77.059584,
+          "west": -39.917952,
+          "south": -77.059584,
+          "east": -36.55872
+        }
+      },
+      {
+        "state": [
+          3,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          4,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          4,
+          1
+        ],
+        "value": -25.776,
+        "policy": "east",
+        "q_values": {
+          "north": -76.26228479999999,
+          "west": -44.3222784,
+          "south": -76.26228479999999,
+          "east": -25.776
+        }
+      },
+      {
+        "state": [
+          4,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          5,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          5,
+          1
+        ],
+        "value": -10.8,
+        "policy": "east",
+        "q_values": {
+          "north": -73.41984,
+          "west": -36.55872,
+          "south": -73.41984,
+          "east": -10.8
+        }
+      },
+      {
+        "state": [
+          5,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          6,
+          1
+        ],
+        "value": 10.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": 10.0
+        }
+      }
+    ]
+  },
+  {
+    "noise": 0.0,
+    "states": [
+      {
+        "state": "TERMINAL_STATE",
+        "value": 0,
+        "policy": null,
+        "q_values": {}
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "value": 1.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": 1.0
+        }
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "value": 5.9049000000000005,
+        "policy": "east",
+        "q_values": {
+          "north": -90.0,
+          "west": 0.9,
+          "south": -90.0,
+          "east": 5.9049000000000005
+        }
+      },
+      {
+        "state": [
+          1,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          2,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          2,
+          1
+        ],
+        "value": 6.561,
+        "policy": "east",
+        "q_values": {
+          "north": -90.0,
+          "west": 5.3144100000000005,
+          "south": -90.0,
+          "east": 6.561
+        }
+      },
+      {
+        "state": [
+          2,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          3,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          3,
+          1
+        ],
+        "value": 7.29,
+        "policy": "east",
+        "q_values": {
+          "north": -90.0,
+          "west": 5.9049000000000005,
+          "south": -90.0,
+          "east": 7.29
+        }
+      },
+      {
+        "state": [
+          3,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          4,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          4,
+          1
+        ],
+        "value": 8.1,
+        "policy": "east",
+        "q_values": {
+          "north": -90.0,
+          "west": 6.561,
+          "south": -90.0,
+          "east": 8.1
+        }
+      },
+      {
+        "state": [
+          4,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          5,
+          0
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          5,
+          1
+        ],
+        "value": 9.0,
+        "policy": "east",
+        "q_values": {
+          "north": -90.0,
+          "west": 7.29,
+          "south": -90.0,
+          "east": 9.0
+        }
+      },
+      {
+        "state": [
+          5,
+          2
+        ],
+        "value": -100.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": -100.0
+        }
+      },
+      {
+        "state": [
+          6,
+          1
+        ],
+        "value": 10.0,
+        "policy": "exit",
+        "q_values": {
+          "exit": 10.0
+        }
+      }
+    ]
+  }
+]

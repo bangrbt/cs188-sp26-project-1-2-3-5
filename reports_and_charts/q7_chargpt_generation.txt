@@ -1,0 +1,54 @@
+=============================================================================
+  DEMO SINH KỊCH SHAKESPEARE: SO SÁNH BASELINE Q7 VS. ENHANCED MULTI-HEAD GPT
+=============================================================================
+Corpus: Complete Shakespeare Plays (1,115,393 chars | 65 unique chars)
+1) CS188 Baseline GPT (No PosEmb, 1-Head) -> Val Loss: 1.9076 | Perplexity: 6.74
+2) Enhanced GPT (+PosEmb, 4-Head, GELU)   -> Val Loss: 1.6375 | Perplexity: 5.14
+
+--- [Enhanced GPT | T=0.75, top_k=20] Prompt: ROMEO: ---
+ROMEO:
+I content to them the time modest not here:
+There's not fair with a pieces.
+
+KING RICHARD III:
+My than you, and your late,
+Which a spoke him, made the resolve
+That impleasure have him wind the horse.
+
+POMPEY:
+I thank should her doom the king friend to be lass 
+
+--- [Enhanced GPT | T=0.75, top_k=20] Prompt: HAMLET: ---
+HAMLET:
+What I will all them one a modest not keep:
+There's count of York and will conceen,
+And prevented that you, and your late
+And more thy brother saw the resolve
+Than impleasure have him wind the horse.
+
+POMPEY:
+I thank should her doom the king friend to be lass 
+
+--- [Enhanced GPT | T=0.75, top_k=20] Prompt: KING: ---
+KING:
+What I will any my more lord.
+
+ROMEO:
+Well, consul you made you well, will not fear that the enemy.
+
+Citizen:
+My lord, the common's post of the and court hath prome may
+Markle the prisonerish upon the sends the tale.
+
+DUKE VINCENTIO:
+And let her wear heart to 
+
+--- [CS188 Baseline GPT (No PosEmb) | Unfiltered Multinomial] Prompt: ROMEO: ---
+ROMEO:
+I cunanotnus thim tear dukeed thannd hey,
+Ands tou yetlme, and beelapiniseds we surong.
+
+Prepecuse I of minded it ditcereman, your thy
+brothanged us.
+
+First First thman, nifled is he indewith unor icess: wilth me, worse 

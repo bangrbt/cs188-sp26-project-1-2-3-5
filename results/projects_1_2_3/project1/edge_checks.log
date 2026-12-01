@@ -1,0 +1,10 @@
+tinyCorners: consistency verified on 384 reachable states
+tinySearch: consistency verified on 8100 reachable states
+test_astar_reopens_with_inconsistent_admissible_heuristic (__main__.search_checks.<locals>.SearchChecks.test_astar_reopens_with_inconsistent_admissible_heuristic) ... ok
+test_heuristic_consistency_on_entire_small_state_spaces (__main__.search_checks.<locals>.SearchChecks.test_heuristic_consistency_on_entire_small_state_spaces) ... ok
+test_start_goal_and_disconnected_cycles (__main__.search_checks.<locals>.SearchChecks.test_start_goal_and_disconnected_cycles) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.431s
+
+OK

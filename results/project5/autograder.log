@@ -1,0 +1,86 @@
+
+Question q1
+===========
+*** q1) check_perceptron
+Sanity checking perceptron...
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:334: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  expected_prediction = np.where(np.dot(point, p.get_weights().data.T) >= 0, 1, -1).item()
+Sanity checking perceptron weight updates...
+Sanity checking complete. Now training perceptron
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:394: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  accuracy = np.mean(np.where(np.dot(dataset.x, model.get_weights().data.T) >= 0.0, 1.0, -1.0) == dataset.y)
+*** PASS: check_perceptron
+
+### Question q1: 5/5 ###
+
+Question q2
+===========
+*** q2) check_regression
+Your final loss is: 0.007714
+*** PASS: check_regression
+
+### Question q2: 5/5 ###
+
+Question q3
+===========
+*** q3) check_digit_classification
+Your final test set accuracy is: 97.540000%
+*** PASS: check_digit_classification
+
+### Question q3: 5/5 ###
+
+Question q4
+===========
+*** q4) check_lang_id
+Alphabet: abcdefghijklmnopqrstuvwxyzáäèéêëíïñóöúüąćęłńśźż
+
+C:\csAi\proj_CK\github_publish\machinelearning\backend.py:392: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\torch\csrc\utils\tensor_new.cpp:281.)
+  return torch.nn.functional.pad(torch.tensor(xs, dtype=torch.float),(0,0,0,0,0,10 - len(xs))), torch.tensor(y, dtype=torch.float)
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:517: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  inp_xs = torch.tensor(inp_xs[:word_length], requires_grad=True)
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:536: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  inp_xs = torch.tensor(inp_xs[:word_length], requires_grad=True)
+C:\csAi\proj_CK\github_publish\machinelearning\backend.py:420: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  all_predicted_probs = [sftmax(torch.tensor(i)) for i in all_predicted]
+C:\Python311\Lib\site-packages\torch\nn\modules\module.py:1736: UserWarning: Implicit dimension choice for softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+Your final test set accuracy is: 86.600000%
+*** PASS: check_lang_id
+
+### Question q4: 5/5 ###
+
+Question q5
+===========
+*** q5) check_convolution
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:574: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  inp_x = torch.tensor(dataset[:batch_size]['x'], dtype=torch.float, requires_grad=True)
+C:\csAi\proj_CK\github_publish\machinelearning\autograder.py:575: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  inp_y = torch.tensor(dataset[:batch_size]['label'], dtype=torch.float, requires_grad=True)
+Your final test set accuracy is: 98.000000%
+*** PASS: check_convolution
+
+### Question q5: 3/3 ###
+
+Question q6
+===========
+*** q6) check_attention
+*** PASS: check_attention
+
+### Question q6: 2/2 ###
+
+Finished at 15:39:16
+
+Provisional grades
+==================
+Question q1: 5/5
+Question q2: 5/5
+Question q3: 5/5
+Question q4: 5/5
+Question q5: 3/3
+Question q6: 2/2
+------------------
+Total: 25/25
+
+Your grades are NOT yet registered.  To register your grades, make sure
+to follow your instructor's guidelines to receive credit on your project.
+

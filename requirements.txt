@@ -1,0 +1,6 @@
+# Versions used to run the projects and generate the saved results (Python 3.11).
+numpy==2.2.4
+torch==2.5.1
+matplotlib==3.10.1
+Pillow==11.1.0
+scikit-learn==1.8.0

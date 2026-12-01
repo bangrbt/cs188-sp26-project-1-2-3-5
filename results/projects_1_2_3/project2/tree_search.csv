@@ -1,0 +1,10 @@
+agent,depth,action,successors,seconds
+MinimaxAgent,1,West,33,0.0008560000001125445
+AlphaBetaAgent,1,West,19,0.0005211999998664396
+ExpectimaxAgent,1,West,33,0.0007818000001407199
+MinimaxAgent,2,West,211,0.005103500000132044
+AlphaBetaAgent,2,West,179,0.004484900000079506
+ExpectimaxAgent,2,West,211,0.00513690000002498
+MinimaxAgent,3,Stop,1160,0.029057200000124794
+AlphaBetaAgent,3,Stop,886,0.022773099999994884
+ExpectimaxAgent,3,Stop,1160,0.028383099999928163

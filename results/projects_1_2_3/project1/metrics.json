@@ -1,0 +1,83 @@
+{
+  "seed": 188,
+  "position_search": [
+    {
+      "layout": "mediumMaze",
+      "algorithm": "DFS",
+      "steps": 130,
+      "cost": 130,
+      "expanded": 146,
+      "seconds": 0.0003963999999996304
+    },
+    {
+      "layout": "mediumMaze",
+      "algorithm": "BFS",
+      "steps": 68,
+      "cost": 68,
+      "expanded": 269,
+      "seconds": 0.0007530999998834886
+    },
+    {
+      "layout": "mediumMaze",
+      "algorithm": "UCS",
+      "steps": 68,
+      "cost": 68,
+      "expanded": 269,
+      "seconds": 0.0009268000001156906
+    },
+    {
+      "layout": "mediumMaze",
+      "algorithm": "A* Manhattan",
+      "steps": 68,
+      "cost": 68,
+      "expanded": 221,
+      "seconds": 0.0006416999999601103
+    },
+    {
+      "layout": "trickySearch",
+      "algorithm": "astar_food",
+      "steps": 60,
+      "cost": 60,
+      "expanded": null,
+      "seconds": null
+    },
+    {
+      "layout": "bigSearch",
+      "algorithm": "closest_dot",
+      "steps": 350,
+      "cost": 350,
+      "expanded": null,
+      "seconds": null
+    }
+  ],
+  "weighted_ucs": [
+    {
+      "cost_function": "Prefer East: 0.5^x",
+      "steps": 74,
+      "cost": 1.000976583804004,
+      "expanded": 260
+    },
+    {
+      "cost_function": "Prefer West: 2^x",
+      "steps": 152,
+      "cost": 17183280440,
+      "expanded": 173
+    }
+  ],
+  "heuristic_search": [
+    {
+      "layout": "mediumCorners",
+      "algorithm": "A*",
+      "steps": 106,
+      "expanded": 741,
+      "seconds": 0.009913599999890721
+    },
+    {
+      "layout": "trickySearch",
+      "algorithm": "A*",
+      "steps": 60,
+      "expanded": 4137,
+      "seconds": 0.31809659999998985
+    }
+  ]
+}

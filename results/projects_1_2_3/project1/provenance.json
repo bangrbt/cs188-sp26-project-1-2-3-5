@@ -1,0 +1,13 @@
+{
+  "starter_files_checked": 190,
+  "modified_files": [
+    "search.py",
+    "searchAgents.py"
+  ],
+  "archive_sha256": "d212f664b97ee38548dd868dfc5ce187f1a2147cfb90b0469e4fffe6e0a160c3",
+  "project": 1,
+  "demo_seed": 188,
+  "generated_at": "2026-12-01T15:35:47.100542+07:00",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "assignment": "https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj1/"
+}

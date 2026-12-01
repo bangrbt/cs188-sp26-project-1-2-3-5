@@ -1,0 +1,12 @@
+{
+  "starter_files_checked": 211,
+  "modified_files": [
+    "multiAgents.py"
+  ],
+  "archive_sha256": "cc762e929d867acb92302c00610c91f9c7560a7406758e517df9964e2d1c0f15",
+  "project": 2,
+  "demo_seed": 188,
+  "generated_at": "2026-12-01T15:35:54.007470+07:00",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "assignment": "https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj2/"
+}

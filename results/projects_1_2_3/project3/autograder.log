@@ -1,0 +1,331 @@
+Starting on 12-1 at 15:35:54
+
+Question q1
+===========
+
+*** PASS: test_cases\q1\1-tinygrid.test
+*** PASS: test_cases\q1\2-tinygrid-noisy.test
+*** PASS: test_cases\q1\3-bridge.test
+*** PASS: test_cases\q1\4-discountgrid.test
+
+### Question q1: 5/5 ###
+
+
+Question q2
+===========
+
+*** PASS: test_cases\q2\1-bridge-grid.test
+
+### Question q2: 1/1 ###
+
+
+Question q3
+===========
+
+*** PASS: test_cases\q3\1-question-3.1.test
+*** PASS: test_cases\q3\1-question-3.6.test
+*** PASS: test_cases\q3\2-question-3.2.test
+*** PASS: test_cases\q3\3-question-3.3.test
+*** PASS: test_cases\q3\4-question-3.4.test
+*** PASS: test_cases\q3\5-question-3.5.test
+
+### Question q3: 6/6 ###
+
+
+Question q4
+===========
+
+*** PASS: test_cases\q4\1-tinygrid.test
+*** PASS: test_cases\q4\2-tinygrid-noisy.test
+*** PASS: test_cases\q4\3-bridge.test
+*** PASS: test_cases\q4\4-discountgrid.test
+
+### Question q4: 1/0 ###
+
+
+Question q5
+===========
+
+*** PASS: test_cases\q5\1-tinygrid.test
+*** PASS: test_cases\q5\2-tinygrid-noisy.test
+*** PASS: test_cases\q5\3-bridge.test
+*** PASS: test_cases\q5\4-discountgrid.test
+
+### Question q5: 5/5 ###
+
+
+Question q6
+===========
+
+*** PASS: test_cases\q6\1-tinygrid.test
+*** PASS: test_cases\q6\2-tinygrid-noisy.test
+*** PASS: test_cases\q6\3-bridge.test
+*** PASS: test_cases\q6\4-discountgrid.test
+
+### Question q6: 2/2 ###
+
+
+Question q7
+===========
+
+*** PASS: test_cases\q7\grade-agent.test
+
+### Question q7: 1/1 ###
+
+
+Question q8
+===========
+
+Beginning 2000 episodes of Training
+Reinforcement Learning Status:
+	Completed 100 out of 2000 training episodes
+	Average Rewards over all training: -510.09
+	Average Rewards for last 100 episodes: -510.09
+	Episode took 0.27 seconds
+Reinforcement Learning Status:
+	Completed 200 out of 2000 training episodes
+	Average Rewards over all training: -511.44
+	Average Rewards for last 100 episodes: -512.78
+	Episode took 0.41 seconds
+Reinforcement Learning Status:
+	Completed 300 out of 2000 training episodes
+	Average Rewards over all training: -474.83
+	Average Rewards for last 100 episodes: -401.61
+	Episode took 0.43 seconds
+Reinforcement Learning Status:
+	Completed 400 out of 2000 training episodes
+	Average Rewards over all training: -443.94
+	Average Rewards for last 100 episodes: -351.28
+	Episode took 0.46 seconds
+Reinforcement Learning Status:
+	Completed 500 out of 2000 training episodes
+	Average Rewards over all training: -425.37
+	Average Rewards for last 100 episodes: -351.08
+	Episode took 0.73 seconds
+Reinforcement Learning Status:
+	Completed 600 out of 2000 training episodes
+	Average Rewards over all training: -392.55
+	Average Rewards for last 100 episodes: -228.44
+	Episode took 0.82 seconds
+Reinforcement Learning Status:
+	Completed 700 out of 2000 training episodes
+	Average Rewards over all training: -361.91
+	Average Rewards for last 100 episodes: -178.11
+	Episode took 0.73 seconds
+Reinforcement Learning Status:
+	Completed 800 out of 2000 training episodes
+	Average Rewards over all training: -345.18
+	Average Rewards for last 100 episodes: -228.07
+	Episode took 0.72 seconds
+Reinforcement Learning Status:
+	Completed 900 out of 2000 training episodes
+	Average Rewards over all training: -331.22
+	Average Rewards for last 100 episodes: -219.49
+	Episode took 0.81 seconds
+Reinforcement Learning Status:
+	Completed 1000 out of 2000 training episodes
+	Average Rewards over all training: -312.16
+	Average Rewards for last 100 episodes: -140.62
+	Episode took 0.84 seconds
+Reinforcement Learning Status:
+	Completed 1100 out of 2000 training episodes
+	Average Rewards over all training: -288.21
+	Average Rewards for last 100 episodes: -48.77
+	Episode took 0.92 seconds
+Reinforcement Learning Status:
+	Completed 1200 out of 2000 training episodes
+	Average Rewards over all training: -270.74
+	Average Rewards for last 100 episodes: -78.52
+	Episode took 0.74 seconds
+Reinforcement Learning Status:
+	Completed 1300 out of 2000 training episodes
+	Average Rewards over all training: -243.37
+	Average Rewards for last 100 episodes: 85.10
+	Episode took 0.82 seconds
+Reinforcement Learning Status:
+	Completed 1400 out of 2000 training episodes
+	Average Rewards over all training: -220.66
+	Average Rewards for last 100 episodes: 74.50
+	Episode took 0.89 seconds
+Reinforcement Learning Status:
+	Completed 1500 out of 2000 training episodes
+	Average Rewards over all training: -190.82
+	Average Rewards for last 100 episodes: 226.94
+	Episode took 0.85 seconds
+Reinforcement Learning Status:
+	Completed 1600 out of 2000 training episodes
+	Average Rewards over all training: -161.59
+	Average Rewards for last 100 episodes: 276.94
+	Episode took 0.89 seconds
+Reinforcement Learning Status:
+	Completed 1700 out of 2000 training episodes
+	Average Rewards over all training: -141.72
+	Average Rewards for last 100 episodes: 176.13
+	Episode took 0.79 seconds
+Reinforcement Learning Status:
+	Completed 1800 out of 2000 training episodes
+	Average Rewards over all training: -121.80
+	Average Rewards for last 100 episodes: 216.92
+	Episode took 0.84 seconds
+Reinforcement Learning Status:
+	Completed 1900 out of 2000 training episodes
+	Average Rewards over all training: -105.07
+	Average Rewards for last 100 episodes: 195.96
+	Episode took 0.99 seconds
+Reinforcement Learning Status:
+	Completed 2000 out of 2000 training episodes
+	Average Rewards over all training: -89.46
+	Average Rewards for last 100 episodes: 207.10
+	Episode took 0.87 seconds
+Training Done (turning off epsilon and alpha)
+---------------------------------------------
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 503
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 495
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 499
+Pacman emerges victorious! Score: 503
+Reinforcement Learning Status:
+	Completed 100 test episodes
+	Average Rewards over testing: 500.68
+	Average Rewards for last 100 episodes: 500.68
+	Episode took 0.83 seconds
+Average Score: 500.68
+Scores:        503.0, 503.0, 499.0, 499.0, 503.0, 503.0, 503.0, 503.0, 495.0, 503.0, 499.0, 503.0, 503.0, 503.0, 503.0, 503.0, 495.0, 503.0, 503.0, 503.0, 503.0, 503.0, 503.0, 503.0, 499.0, 495.0, 503.0, 503.0, 495.0, 495.0, 495.0, 499.0, 499.0, 503.0, 503.0, 503.0, 503.0, 495.0, 499.0, 503.0, 495.0, 499.0, 503.0, 503.0, 503.0, 503.0, 499.0, 503.0, 495.0, 503.0, 503.0, 503.0, 503.0, 499.0, 503.0, 499.0, 503.0, 503.0, 499.0, 503.0, 503.0, 503.0, 503.0, 503.0, 495.0, 499.0, 503.0, 495.0, 499.0, 495.0, 495.0, 503.0, 495.0, 503.0, 499.0, 503.0, 503.0, 503.0, 495.0, 495.0, 503.0, 503.0, 499.0, 503.0, 503.0, 495.0, 499.0, 503.0, 503.0, 503.0, 499.0, 503.0, 503.0, 503.0, 499.0, 499.0, 495.0, 499.0, 499.0, 503.0
+Win Rate:      100/100 (1.00)
+Record:        Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win, Win
+*** PASS: test_cases\q8\grade-agent.test (1 of 1 points)
+***     Grading agent using command:  python pacman.py -p PacmanQAgent -x 2000 -n 2100 -l smallGrid -q -f --fixRandomSeed
+***     100 wins (1 of 1 points)
+***         Grading scheme:
+***          < 70:  0 points
+***         >= 70:  1 points
+
+### Question q8: 1/1 ###
+
+
+Question q9
+===========
+
+*** PASS: test_cases\q9\1-tinygrid.test
+*** PASS: test_cases\q9\2-tinygrid-noisy.test
+*** PASS: test_cases\q9\3-bridge.test
+*** PASS: test_cases\q9\4-discountgrid.test
+*** PASS: test_cases\q9\5-coord-extractor.test
+
+### Question q9: 4/4 ###
+
+
+Finished at 15:36:11
+
+Provisional grades
+==================
+Question q1: 5/5
+Question q2: 1/1
+Question q3: 6/6
+Question q4: 1/0
+Question q5: 5/5
+Question q6: 2/2
+Question q7: 1/1
+Question q8: 1/1
+Question q9: 4/4
+------------------
+Total: 26/25
+
+Your grades are NOT yet registered.  To register your grades, make sure
+to follow your instructor's guidelines to receive credit on your project.
+

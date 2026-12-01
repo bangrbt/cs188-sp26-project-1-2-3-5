@@ -1,0 +1,496 @@
+{
+  "generated_at": "2026-12-01T12:46:21.002835+07:00",
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "matplotlib": "3.10.1",
+    "Pillow": "11.1.0"
+  },
+  "projects": [
+    {
+      "project": 1,
+      "technical_score": "26/25",
+      "source_directory": "search",
+      "source_integrity": {
+        "starter_files_checked": 190,
+        "modified_files": [
+          "search.py",
+          "searchAgents.py"
+        ],
+        "archive_sha256": "d212f664b97ee38548dd868dfc5ce187f1a2147cfb90b0469e4fffe6e0a160c3"
+      },
+      "submission": {
+        "path": "submissions/project1.zip",
+        "sha256": "6ce5bec7e44eef53cf101d42fd59a446c5db0bf078059ac150071f41ce954414"
+      },
+      "source_files": [
+        {
+          "path": "search/search.py",
+          "sha256": "e6f01da476dc9e71dd0ed1dd7671c88afe08b9a1f4248316ffd8990c7a6f3ffb"
+        },
+        {
+          "path": "search/searchAgents.py",
+          "sha256": "89ad8705221b484329a44eb5053cd8a9a765c4253d2c72e8f5f09163c2bed6d1"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "project1/astar_food.gif",
+          "bytes": 157921,
+          "sha256": "3fe1ba829532b63884d3afe3158480f563af466e69a5f72ef2d2263fa8edfdbb"
+        },
+        {
+          "path": "project1/astar_food_final.png",
+          "bytes": 10503,
+          "sha256": "11ce3c873eb369ee122dd21856c89322201a2112418e4daa27a6a007c04de63f"
+        },
+        {
+          "path": "project1/astar_food_middle.png",
+          "bytes": 11241,
+          "sha256": "181754fd875d54e566be6c67c4a20613c066695781eee3c174bcff885e315c68"
+        },
+        {
+          "path": "project1/astar_food_replay.json",
+          "bytes": 12950,
+          "sha256": "4f2ba3dbb76d9091311b64615c7966c545e606428e613c77739fe652ff5e44ed"
+        },
+        {
+          "path": "project1/astar_food_start.png",
+          "bytes": 10991,
+          "sha256": "07db8313a5133201173ff8b746e70390a48b5df0e91bd0490d2946df26181377"
+        },
+        {
+          "path": "project1/autograder.log",
+          "bytes": 9270,
+          "sha256": "c8911b732395b8719cf8f073f797a8c77e3024b7f109a13597c883512a843521"
+        },
+        {
+          "path": "project1/autograder_scores.png",
+          "bytes": 51811,
+          "sha256": "65a6c0eb87b96520fb09845f3e600a5690ad73f3a16e0634582d076329b88589"
+        },
+        {
+          "path": "project1/closest_dot.gif",
+          "bytes": 382791,
+          "sha256": "0e995ebe1372e45feda7f54cfb187644f648417e8e1e7c6b1c481a1bcd3cd36d"
+        },
+        {
+          "path": "project1/closest_dot_final.png",
+          "bytes": 14766,
+          "sha256": "f4d25a125a92b1416fc1534616a73182d9bd25095db39bd2f1291a4b1ea23977"
+        },
+        {
+          "path": "project1/closest_dot_middle.png",
+          "bytes": 16099,
+          "sha256": "1cc3bd11224045bac1de89e77985527ebb3824a10cfe762b73b76b527f9cccfc"
+        },
+        {
+          "path": "project1/closest_dot_replay.json",
+          "bytes": 336928,
+          "sha256": "bad691283ef3f2c40eef682f466b7aebb7d260b828e075d4aaec8222879ade9f"
+        },
+        {
+          "path": "project1/closest_dot_start.png",
+          "bytes": 16297,
+          "sha256": "38dd9a4d133e6360df25fe90e13e6ceebe2dd2aaa70343800989d8ca49095fe1"
+        },
+        {
+          "path": "project1/corners_food_paths.png",
+          "bytes": 39564,
+          "sha256": "9d7f7c91ad18495478e029c179751c25d4ca20bab94f0600c99623d33dc6cb2f"
+        },
+        {
+          "path": "project1/demos.log",
+          "bytes": 471,
+          "sha256": "42a45b866e96e2d7035a0b1e41872e443ed8cb266401f8b46788550104cdc1f8"
+        },
+        {
+          "path": "project1/edge_checks.log",
+          "bytes": 694,
+          "sha256": "f708f37a7ea6b7ddb75421bd41d906e8733dc5947ba42631f672a3589667d913"
+        },
+        {
+          "path": "project1/grades.json",
+          "bytes": 987,
+          "sha256": "d79fa11fbf40cbe38f2645cd41972121af51ea2432339970a77bc6a848a81fc2"
+        },
+        {
+          "path": "project1/mediumCorners_path.json",
+          "bytes": 5314,
+          "sha256": "cf4359318de2aa8c931a721f9abd82f71963d82d8143b4dc24946217c56832fd"
+        },
+        {
+          "path": "project1/mediumMaze_paths.json",
+          "bytes": 15520,
+          "sha256": "08f301275d885c73a52fc4dae3acfefc69787b43d25e62ca851b60c3d69a4a79"
+        },
+        {
+          "path": "project1/metrics.json",
+          "bytes": 1742,
+          "sha256": "43375063b8aef267c1e6ceb98885e6bdc8cdc3e987d7e89adeb8ff7dccd419df"
+        },
+        {
+          "path": "project1/provenance.json",
+          "bytes": 448,
+          "sha256": "b2d71a5bb680f9e7c3e9f755e0638c827abb895a8650f0c1bb4b949029aec252"
+        },
+        {
+          "path": "project1/search_comparison.png",
+          "bytes": 44630,
+          "sha256": "6b7766f5d6327e846740487d664ef85de5ff481dfaa3cc084fb1306caf340719"
+        },
+        {
+          "path": "project1/search_metrics.csv",
+          "bytes": 315,
+          "sha256": "ff4b6bf006e5aaa20d0f40d77c20cd85060cdfb6c11fcadef8a2b926527d1c39"
+        },
+        {
+          "path": "project1/search_paths.png",
+          "bytes": 460962,
+          "sha256": "b5651bef895aa7509f32761f5b443f68d7a2e5f9bf58dd6bb6b912a86a14b035"
+        },
+        {
+          "path": "project1/trickySearch_path.json",
+          "bytes": 3069,
+          "sha256": "748082ca65c4f52f4ec5bf49100067b66aacb147bebc9399dad0b5ddcfef7f1a"
+        },
+        {
+          "path": "project1/weighted_ucs.json",
+          "bytes": 248,
+          "sha256": "3e2efc7ef966b451bb209b373f3ad27fd80a798d40d748928ed2389aeda8a9d2"
+        },
+        {
+          "path": "project1/weighted_ucs.png",
+          "bytes": 38547,
+          "sha256": "b73373ec807f0a838627da86c19d135cab3d6b567b2f1506ea785f7949848181"
+        }
+      ]
+    },
+    {
+      "project": 2,
+      "technical_score": "25/25",
+      "source_directory": "multiagent",
+      "source_integrity": {
+        "starter_files_checked": 211,
+        "modified_files": [
+          "multiAgents.py"
+        ],
+        "archive_sha256": "cc762e929d867acb92302c00610c91f9c7560a7406758e517df9964e2d1c0f15"
+      },
+      "submission": {
+        "path": "submissions/project2.zip",
+        "sha256": "c866e0d449c558d1714371bfe3d297a76e6bb759da31148b03f36f356376d6fe"
+      },
+      "source_files": [
+        {
+          "path": "multiagent/multiAgents.py",
+          "sha256": "cbb5ba61bd6d188126fa6dc9791acd55a6d366f897a1f537ddccffd2d7c28f29"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "project2/autograder.log",
+          "bytes": 8090,
+          "sha256": "870799b0677b98e24cac4a521befe24796bd604b4050c4d69a5036fdbd027982"
+        },
+        {
+          "path": "project2/autograder_scores.png",
+          "bytes": 50826,
+          "sha256": "165514474b7ec387c636db5c5e9ade80fd383785178b7422cddfd42a6b9c9835"
+        },
+        {
+          "path": "project2/demos.log",
+          "bytes": 2157,
+          "sha256": "ca2a9fb10b181454098edc8692c9ba9b1dc222aac45ac0af39029450954711b7"
+        },
+        {
+          "path": "project2/edge_checks.log",
+          "bytes": 353,
+          "sha256": "9d689bb9fb5a7b613ca4065a017a1e544c89d7dc6cbdb8579e6882ba3d6c1acc"
+        },
+        {
+          "path": "project2/expectimax_better.gif",
+          "bytes": 328965,
+          "sha256": "d0586185a934a132489d0693f90700425f00f8b280b42eb311504c31bdbc8625"
+        },
+        {
+          "path": "project2/expectimax_better_final.png",
+          "bytes": 11230,
+          "sha256": "5a4d004cc27d34e4038b46bfdcf24a642fc07f059fe2d02fd669da55957a6336"
+        },
+        {
+          "path": "project2/expectimax_better_middle.png",
+          "bytes": 12099,
+          "sha256": "8f0b0bae5498e2a43d67de591bc4cc6d0764ea6c50a1dde0faa02af6c7d6f071"
+        },
+        {
+          "path": "project2/expectimax_better_replay.json",
+          "bytes": 97725,
+          "sha256": "d34a535e07790e23a5f20bebd97a6b03a3592d36d638cceaff54b512581a304f"
+        },
+        {
+          "path": "project2/expectimax_better_start.png",
+          "bytes": 11895,
+          "sha256": "eefed2737473ee339a21654a197f20d5e3ba0b0c3edcd84bc34ec07eef3e58ac"
+        },
+        {
+          "path": "project2/grades.json",
+          "bytes": 746,
+          "sha256": "56f0491a2e2c6aadab9d72c45b5a5a44744421cf21b62c81357b1fa670363ac9"
+        },
+        {
+          "path": "project2/metrics.json",
+          "bytes": 2844,
+          "sha256": "39c38de920ce72511e93b98220b4c387d3ae7d468a8d38acb6bc421a3c1753d1"
+        },
+        {
+          "path": "project2/provenance.json",
+          "bytes": 429,
+          "sha256": "50e9325c180e5bf6ccc59186206243438d945b79bb79ba8d6fc7ab86edb7b154"
+        },
+        {
+          "path": "project2/reflex.gif",
+          "bytes": 331342,
+          "sha256": "e342b1a1543ac3b1d915c4fe942138f41375f420b5044e0ad209a2547ce09f02"
+        },
+        {
+          "path": "project2/reflex_final.png",
+          "bytes": 10924,
+          "sha256": "6048f2d8940e279abe96ce5119def0d5273dac11bd5663eaa9ee5377b7ae8f45"
+        },
+        {
+          "path": "project2/reflex_middle.png",
+          "bytes": 11811,
+          "sha256": "3b20dde7d0fab06b05217fcdb004422cf8fcd15b0aa0c5611d8364442a6cccd5"
+        },
+        {
+          "path": "project2/reflex_replay.json",
+          "bytes": 64227,
+          "sha256": "7c0e92f5746a5663a2ae08f30843b56879f4af67ae26f19d8d9242064c10842b"
+        },
+        {
+          "path": "project2/reflex_start.png",
+          "bytes": 12014,
+          "sha256": "e6dd829c7677e53e75ce566f132cc76cca8d29ce19104a14fbe10689a7e1ca3c"
+        },
+        {
+          "path": "project2/trapped_comparison.png",
+          "bytes": 58441,
+          "sha256": "1a14d3366a20da901c867f66cd89a7577c1be1319ba4ce53682ca5e935955af4"
+        },
+        {
+          "path": "project2/tree_expansions.png",
+          "bytes": 58707,
+          "sha256": "28d910c0b26b97f934e83ca5f359dbffc55395531a7b217a56c12c86bfca1591"
+        },
+        {
+          "path": "project2/tree_search.csv",
+          "bytes": 469,
+          "sha256": "92f59e27fc8ad09a1b2749b89c2f81cfd118aa6d95e1478c45b919e8aede2a9e"
+        }
+      ]
+    },
+    {
+      "project": 3,
+      "technical_score": "26/25",
+      "source_directory": "reinforcement",
+      "source_integrity": {
+        "starter_files_checked": 113,
+        "modified_files": [
+          "analysis.py",
+          "qlearningAgents.py",
+          "valueIterationAgents.py"
+        ],
+        "archive_sha256": "93180c14ee1fa6f95cb7539e53d566229ee807eec690b562daa17ec83e98ad44"
+      },
+      "submission": {
+        "path": "submissions/project3.zip",
+        "sha256": "97c1fb03d3210c30722a2a63194318bd7bbc5eec3ac3c18302d64ff8048870f7"
+      },
+      "source_files": [
+        {
+          "path": "reinforcement/analysis.py",
+          "sha256": "1b69286566e7a4d382a680f51a1e2c102032459e5209b060f9f5a256e0e23120"
+        },
+        {
+          "path": "reinforcement/qlearningAgents.py",
+          "sha256": "45e057c3e7ce5224e2e476a400cd5143ee324443ea39f89ce8409eb50e5d6a08"
+        },
+        {
+          "path": "reinforcement/valueIterationAgents.py",
+          "sha256": "0e610c0f55957ee9404d386ee1e9cf4079746d68bbf997b9bc0a9002c0e14c12"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "project3/approximate_mediumGrid.gif",
+          "bytes": 39303,
+          "sha256": "f15e996dd8dd168ab765e3d3e83ec827c5111f228a5f159c0dcc03a6efda357a"
+        },
+        {
+          "path": "project3/approximate_mediumGrid_final.png",
+          "bytes": 10420,
+          "sha256": "d248f4972c217f8742b535ac68572974d4865ad2df26ef2e52e2807e3bc92f4b"
+        },
+        {
+          "path": "project3/approximate_mediumGrid_middle.png",
+          "bytes": 10638,
+          "sha256": "9ea59374b960bb22206370eaf0a2c6e48f464bb54b169b6e7180a19182eef900"
+        },
+        {
+          "path": "project3/approximate_mediumGrid_replay.json",
+          "bytes": 2936,
+          "sha256": "5b42e304bd29ff6f4ca5d854ae2120c70f6d41b4413f0df568ef55031ed54776"
+        },
+        {
+          "path": "project3/approximate_mediumGrid_start.png",
+          "bytes": 10661,
+          "sha256": "4f504682c784e91dc4054ae054d82ca7458f998891b5a2b864a24e9316fb77a7"
+        },
+        {
+          "path": "project3/approximate_mediumGrid_weights.json",
+          "bytes": 158,
+          "sha256": "4056910421e0c9cf73340b11862971068cdd6a5ca5262bc33de6ae048e72dbf1"
+        },
+        {
+          "path": "project3/autograder.log",
+          "bytes": 12042,
+          "sha256": "77d3d0894de405cab23c9271cae6e668397611ff3f96206b39fc00f1c4817ed0"
+        },
+        {
+          "path": "project3/autograder_scores.png",
+          "bytes": 55950,
+          "sha256": "12d04c255449cf882169f2909e09d30c00939cf27d1e1c16bccd8f7a5279f4e1"
+        },
+        {
+          "path": "project3/bridge_policy.json",
+          "bytes": 7764,
+          "sha256": "5edd43945ddb9f353181fca0a34861fb71d9fd86ecd211ab213cad4f0efdaed3"
+        },
+        {
+          "path": "project3/bridge_policy.png",
+          "bytes": 62376,
+          "sha256": "421f91044494b14af884b42440c14f530212fb2e2bb9927f054b20cfd85dbdac"
+        },
+        {
+          "path": "project3/crawler.gif",
+          "bytes": 547389,
+          "sha256": "28e539af6c1296cdae373007069cefde94eac00b60629afacc333d02c4c49a2b"
+        },
+        {
+          "path": "project3/crawler_learning.png",
+          "bytes": 104126,
+          "sha256": "a70cf3978b887222ad82bb3c8dea1c5b78f9eaa61093e0b2d904fe0f5fd9ad3d"
+        },
+        {
+          "path": "project3/crawler_pose.png",
+          "bytes": 11014,
+          "sha256": "ddef0d20f6669b73a9de045613d758625e0b774311ac8a046d70129300a04dec"
+        },
+        {
+          "path": "project3/crawler_trace.json",
+          "bytes": 1159767,
+          "sha256": "391ca9107ad875b2ef5c8c6440113c47f65b02e75f45869e3007d16a7b39efcc"
+        },
+        {
+          "path": "project3/demos.log",
+          "bytes": 15238,
+          "sha256": "291e91260b20469e9da8e2c522d9d484b97f8463e24990894b5705577cb9e4cb"
+        },
+        {
+          "path": "project3/discount_policies.json",
+          "bytes": 32014,
+          "sha256": "961090127d13f5c7cacf51c62605c39c1fac47ac966cba6d9a23400343523754"
+        },
+        {
+          "path": "project3/discount_policies.png",
+          "bytes": 200856,
+          "sha256": "8e494461a16ae232897511b2d6880c277215ad1897a87ba1ae07e159aecf743f"
+        },
+        {
+          "path": "project3/edge_checks.log",
+          "bytes": 574,
+          "sha256": "8b41629ab2720a3c5c6ef2bb65238092eb6ff23b6004e0b2599ce17f095c68bf"
+        },
+        {
+          "path": "project3/grades.json",
+          "bytes": 1067,
+          "sha256": "b4765fa8df943ec33c0074dab29075f4ae5ee06a5226fb733018e35796c74547"
+        },
+        {
+          "path": "project3/gridworld_qlearning.json",
+          "bytes": 8285,
+          "sha256": "af1c41e3fee1066498d9106314c367c3cafd4c0383b5b821a71a322c2b542fe5"
+        },
+        {
+          "path": "project3/metrics.json",
+          "bytes": 39219,
+          "sha256": "342ea81d675c4e98e63ef15070c5614e4878f6de3691284eac070d3e9a6c3648"
+        },
+        {
+          "path": "project3/pacman_learning_curves.png",
+          "bytes": 116953,
+          "sha256": "25d5d2f1ac960ae447e082ec6c1624ab7901cdebcc46eb6cf6068772973c1a21"
+        },
+        {
+          "path": "project3/prioritized_sweeping.png",
+          "bytes": 83159,
+          "sha256": "78d6a6b8916eda651d253bd89f2904f0c0d18369ed0135333cc7e122f5221540"
+        },
+        {
+          "path": "project3/provenance.json",
+          "bytes": 485,
+          "sha256": "8ec01d3e219eda94d15cb13e85d2265ab17da756d47320ce81640998c985526f"
+        },
+        {
+          "path": "project3/qlearning_gridworld.png",
+          "bytes": 75486,
+          "sha256": "258f74c72ac0e10d95cadb7a96ad3851010fb636d0f7aadb92fd345da4a31eda"
+        },
+        {
+          "path": "project3/tabular_smallGrid.gif",
+          "bytes": 54760,
+          "sha256": "a000c45d9b1739694402861c620742167a80090840f95b8d41531eb427007b7f"
+        },
+        {
+          "path": "project3/tabular_smallGrid_final.png",
+          "bytes": 10293,
+          "sha256": "02b334e3ce4051e4ec20dc1446bdb4ec558743642c7e941049f9ed5e3e335f15"
+        },
+        {
+          "path": "project3/tabular_smallGrid_middle.png",
+          "bytes": 10386,
+          "sha256": "e9dffffb5360f4f6a9792329f47a456082a177466fa6dc4c3e8b4fa11e03f22d"
+        },
+        {
+          "path": "project3/tabular_smallGrid_qtable.pkl",
+          "bytes": 1540534,
+          "sha256": "63568d0daf6a1d8d6ad287af6b53758c5b88fb4e25093bb98e53697a94c19695"
+        },
+        {
+          "path": "project3/tabular_smallGrid_replay.json",
+          "bytes": 4331,
+          "sha256": "54c457bf1e501668107d2c154f5002c0e718bb9560e314423cf7ebe0e291a81b"
+        },
+        {
+          "path": "project3/tabular_smallGrid_start.png",
+          "bytes": 10777,
+          "sha256": "cfb73b1881cb8148679923ccb520a92624a22b2c5f32488f9ceb1cfc83559cfa"
+        },
+        {
+          "path": "project3/value_iteration.json",
+          "bytes": 10191,
+          "sha256": "572187c46bb52d3e79e1aded9cdf980731f2c5bfaed2d3179476008395f44ff2"
+        },
+        {
+          "path": "project3/value_iteration.png",
+          "bytes": 65362,
+          "sha256": "5ee5c5d4b7d93273601f2af7910b0ecf1236f88f5f1c34f979979d20ef8e9210"
+        }
+      ]
+    }
+  ],
+  "png_count": 35,
+  "gif_count": 7,
+  "note": "Technical local results only. Online reflection and submission not performed."
+}

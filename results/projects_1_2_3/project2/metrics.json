@@ -1,0 +1,146 @@
+{
+  "seed": 188,
+  "tree_search": [
+    {
+      "agent": "MinimaxAgent",
+      "depth": 1,
+      "action": "West",
+      "successors": 33,
+      "seconds": 0.0008560000001125445
+    },
+    {
+      "agent": "AlphaBetaAgent",
+      "depth": 1,
+      "action": "West",
+      "successors": 19,
+      "seconds": 0.0005211999998664396
+    },
+    {
+      "agent": "ExpectimaxAgent",
+      "depth": 1,
+      "action": "West",
+      "successors": 33,
+      "seconds": 0.0007818000001407199
+    },
+    {
+      "agent": "MinimaxAgent",
+      "depth": 2,
+      "action": "West",
+      "successors": 211,
+      "seconds": 0.005103500000132044
+    },
+    {
+      "agent": "AlphaBetaAgent",
+      "depth": 2,
+      "action": "West",
+      "successors": 179,
+      "seconds": 0.004484900000079506
+    },
+    {
+      "agent": "ExpectimaxAgent",
+      "depth": 2,
+      "action": "West",
+      "successors": 211,
+      "seconds": 0.00513690000002498
+    },
+    {
+      "agent": "MinimaxAgent",
+      "depth": 3,
+      "action": "Stop",
+      "successors": 1160,
+      "seconds": 0.029057200000124794
+    },
+    {
+      "agent": "AlphaBetaAgent",
+      "depth": 3,
+      "action": "Stop",
+      "successors": 886,
+      "seconds": 0.022773099999994884
+    },
+    {
+      "agent": "ExpectimaxAgent",
+      "depth": 3,
+      "action": "Stop",
+      "successors": 1160,
+      "seconds": 0.028383099999928163
+    }
+  ],
+  "trapped_experiment": [
+    {
+      "agent": "AlphaBetaAgent",
+      "games": 20,
+      "ghosts": 2,
+      "depth": 3,
+      "wins": 0,
+      "average_score": -501.0,
+      "scores": [
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0,
+        -501.0
+      ]
+    },
+    {
+      "agent": "ExpectimaxAgent",
+      "games": 20,
+      "ghosts": 2,
+      "depth": 3,
+      "wins": 12,
+      "average_score": 118.4,
+      "scores": [
+        532.0,
+        -502.0,
+        -502.0,
+        532.0,
+        532.0,
+        532.0,
+        -502.0,
+        532.0,
+        -502.0,
+        532.0,
+        -502.0,
+        532.0,
+        532.0,
+        -502.0,
+        -502.0,
+        532.0,
+        532.0,
+        532.0,
+        -502.0,
+        532.0
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "agent": "reflex",
+      "layout": "openClassic",
+      "score": 1249.0,
+      "win": true,
+      "turns": 111
+    },
+    {
+      "agent": "expectimax_better",
+      "layout": "smallClassic",
+      "score": 691.0,
+      "win": true,
+      "turns": 359
+    }
+  ]
+}

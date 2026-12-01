@@ -1,0 +1,13 @@
+# Preserve starter bytes, including their original mixed LF/CRLF endings.
+# scripts/run_projects.py verifies support files against the starter ZIPs.
+* -text
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README.md text eol=lf
+requirements*.txt text eol=lf
+*.png binary
+*.gif binary
+*.npz binary
+*.pt binary
+*.pkl binary
+*.zip binary

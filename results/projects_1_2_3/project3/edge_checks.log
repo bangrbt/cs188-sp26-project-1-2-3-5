@@ -1,0 +1,8 @@
+test_identity_features_equal_tabular_updates (__main__.reinforcement_checks.<locals>.ReinforcementChecks.test_identity_features_equal_tabular_updates) ... ok
+test_terminal_and_actionless_nonterminal (__main__.reinforcement_checks.<locals>.ReinforcementChecks.test_terminal_and_actionless_nonterminal) ... ok
+test_unseen_action_beats_negative_seen_action (__main__.reinforcement_checks.<locals>.ReinforcementChecks.test_unseen_action_beats_negative_seen_action) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

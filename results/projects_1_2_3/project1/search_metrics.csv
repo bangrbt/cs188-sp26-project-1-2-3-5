@@ -1,0 +1,7 @@
+layout,algorithm,steps,cost,expanded,seconds
+mediumMaze,DFS,130,130,146,0.0003963999999996304
+mediumMaze,BFS,68,68,269,0.0007530999998834886
+mediumMaze,UCS,68,68,269,0.0009268000001156906
+mediumMaze,A* Manhattan,68,68,221,0.0006416999999601103
+trickySearch,astar_food,60,60,,
+bigSearch,closest_dot,350,350,,
